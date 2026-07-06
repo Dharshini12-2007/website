@@ -1,0 +1,456 @@
+Act as a Senior Front-End Developer, UI/UX Designer, and SEO Expert.
+
+I want you to build a complete, premium, responsive portfolio website for my Beauty Parlour business.
+
+IMPORTANT:
+Generate the website in THREE SEPARATE FILES.
+
+Do NOT combine HTML, CSS, and JavaScript.
+
+Generate them in this order:
+
+1. index.html
+2. style.css
+3. script.js
+
+After completing one file, wait for me to type "Continue" before generating the next file.
+
+========================================
+
+TECHNOLOGIES
+
+• HTML5
+• CSS3
+• JavaScript (ES6)
+• Bootstrap 5
+• Font Awesome
+• Google Fonts (Poppins & Playfair Display)
+
+========================================
+
+BUSINESS DETAILS
+
+Business Name:
+[Your Beauty Parlour Name]
+
+Owner:
+[Your Name]
+
+Tagline:
+"Enhancing Beauty, Inspiring Confidence"
+
+Business Type:
+Beauty Parlour | Bridal Makeup | Hair Salon | Skin Care | Nail Studio
+
+Location:
+[Your City]
+
+Phone:
+[Your Phone Number]
+
+Email:
+[Your Email]
+
+WhatsApp:
+[Your WhatsApp Number]
+
+Business Hours:
+Monday–Sunday
+9:00 AM – 8:00 PM
+
+========================================
+
+WEBSITE STYLE
+
+Luxury
+
+Elegant
+
+Modern
+
+Professional
+
+Premium
+
+Glassmorphism
+
+Soft Shadows
+
+Rounded Cards
+
+Gradient Buttons
+
+Smooth Animations
+
+Responsive Layout
+
+========================================
+
+COLOR PALETTE
+
+Primary
+#E91E63
+
+Secondary
+#F8BBD0
+
+Accent
+#FFD700
+
+Background
+#FFF8FA
+
+Dark
+#222222
+
+========================================
+
+SECTIONS
+
+1. Sticky Navigation
+
+Logo
+
+Home
+
+About
+
+Services
+
+Packages
+
+Gallery
+
+Testimonials
+
+Contact
+
+Book Appointment Button
+
+Dark Mode Toggle
+
+========================================
+
+2. Hero Section
+
+Large Beauty Banner
+
+Business Name
+
+Tagline
+
+Description
+
+Book Appointment Button
+
+Explore Services Button
+
+Animated Text
+
+========================================
+
+3. About
+
+Owner Introduction
+
+Business Story
+
+Mission
+
+Vision
+
+Experience
+
+Statistics
+
+Happy Clients
+
+Years Experience
+
+Treatments
+
+Awards
+
+========================================
+
+4. Services
+
+Create modern service cards.
+
+Include:
+
+Bridal Makeup
+
+Party Makeup
+
+Hair Cut
+
+Hair Coloring
+
+Hair Spa
+
+Facial
+
+Threading
+
+Waxing
+
+Manicure
+
+Pedicure
+
+Skin Care
+
+Nail Art
+
+Mehendi
+
+Spa
+
+Hair Treatment
+
+Each card contains
+
+Image
+
+Icon
+
+Title
+
+Description
+
+Price
+
+Book Button
+
+========================================
+
+5. Beauty Packages
+
+Silver Package
+
+Gold Package
+
+Diamond Package
+
+Bridal Package
+
+Premium Membership
+
+Include
+
+Features
+
+Price
+
+Book Now Button
+
+========================================
+
+6. Gallery
+
+Responsive Image Grid
+
+Hover Animation
+
+Lightbox Placeholder
+
+========================================
+
+7. Team
+
+Owner
+
+Senior Beautician
+
+Hair Stylist
+
+Makeup Artist
+
+Skin Specialist
+
+Each includes
+
+Photo
+
+Name
+
+Role
+
+Experience
+
+Social Icons
+
+========================================
+
+8. Testimonials
+
+Customer Photo
+
+Name
+
+5-Star Rating
+
+Review
+
+Slider
+
+========================================
+
+9. Appointment Form
+
+Name
+
+Phone
+
+Email
+
+Service
+
+Date
+
+Time
+
+Message
+
+Book Appointment Button
+
+========================================
+
+10. Contact
+
+Address
+
+Phone
+
+Email
+
+WhatsApp
+
+Business Hours
+
+Google Map Placeholder
+
+Social Media Icons
+
+========================================
+
+11. Footer
+
+Logo
+
+Quick Links
+
+Services
+
+Newsletter
+
+Copyright
+
+Back to Top Button
+
+========================================
+
+JAVASCRIPT FEATURES
+
+Sticky Navbar
+
+Dark Mode
+
+Mobile Menu
+
+Scroll Reveal Animation
+
+Animated Counters
+
+Typing Effect
+
+Image Lightbox
+
+Smooth Scrolling
+
+Active Navigation
+
+Form Validation
+
+Back To Top
+
+========================================
+
+CSS FEATURES
+
+CSS Variables
+
+Flexbox
+
+CSS Grid
+
+Glassmorphism
+
+Gradient Buttons
+
+Hover Effects
+
+Animations
+
+Media Queries
+
+Custom Scrollbar
+
+Responsive Design
+
+========================================
+
+SEO
+
+Meta Title
+
+Meta Description
+
+Open Graph Tags
+
+Semantic HTML5
+
+ARIA Labels
+
+Accessible Forms
+
+========================================
+
+PERFORMANCE
+
+Lazy Loading Images
+
+Optimized CSS
+
+Optimized JavaScript
+
+Clean Code
+
+Well Commented
+
+========================================
+
+OUTPUT FORMAT
+
+Generate ONLY ONE FILE at a time.
+
+First generate:
+
+index.html
+
+Wait until I say:
+
+Continue
+
+Then generate:
+
+style.css
+
+Wait again.
+
+Finally generate:
+
+script.js
+
+The code should be production-ready, professional, responsive, and easy to customize.
